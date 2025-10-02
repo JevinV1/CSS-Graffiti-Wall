@@ -1,0 +1,116 @@
+/* ===== Base reset ===== */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: Arial, sans-serif;
+  color: #333;
+  line-height: 1.6;
+
+  /* ===== Pick ONE background (leave the one you want, comment out the others) ===== */
+
+  /* 1) Soft Gradient (default) */
+  background: linear-gradient(to right, #ffecd2, #fcb69f);
+
+  /* 2) Cool Blue Gradient */
+  /* background: linear-gradient(135deg, #89f7fe, #66a6ff); */
+
+  /* 3) Subtle Stripes */
+  /* background: repeating-linear-gradient(
+       45deg,
+       #f0f8ff,
+       #f0f8ff 20px,
+       #e0f7fa 20px,
+       #e0f7fa 40px
+     ); */
+
+  /* 4) Full-Page Image */
+  /* background: url("https://picsum.photos/1200/800") no-repeat center center fixed;
+     background-size: cover; */
+}
+
+/* ===== Header: simple “advanced-looking” navbar with flexbox ===== */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+
+  /* light glass look that works on any background */
+  background: rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(4px);
+  border-bottom: 1px solid rgba(0,0,0,0.1);
+}
+
+header h1 { font-size: 1.25rem; font-weight: 700; }
+
+header nav { display: flex; gap: 1rem; }
+
+header nav a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 600;
+  padding: .4rem .6rem;
+  border-radius: 8px;
+  transition: background .2s, color .2s, transform .15s;
+}
+
+header nav a:hover {
+  background: rgba(0,0,0,0.06);
+  transform: translateY(-1px);
+}
+
+/* ===== Layout ===== */
+main {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+  padding: 24px;
+}
+
+/* ===== Cards ===== */
+.card {
+  background: #fff;
+  padding: 18px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,.08);
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 22px rgba(0,0,0,.12);
+}
+
+.card img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  margin-top: 10px;
+}
+
+/* ===== Button ===== */
+.fun-btn {
+  background: linear-gradient(45deg, #ff6f61, #ffcc70);
+  border: none;
+  padding: 10px 16px;
+  border-radius: 10px;
+  color: white;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform .15s ease, filter .2s ease;
+}
+
+.fun-btn:hover { transform: translateY(-2px); filter: brightness(1.05); }
+.fun-btn:active { transform: translateY(0); }
+
+/* ===== Footer ===== */
+footer {
+  text-align: center;
+  padding: 16px;
+  background: rgba(255,255,255,0.7);
+  backdrop-filter: blur(3px);
+  margin-top: 20px;
+  border-top: 1px solid rgba(0,0,0,0.08);
+}
